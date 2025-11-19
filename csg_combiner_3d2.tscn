@@ -1,0 +1,47 @@
+[gd_scene load_steps=4 format=3 uid="uid://ee45rg8kpse4"]
+
+[ext_resource type="Texture2D" uid="uid://cxhd05ayp7hrn" path="res://black/texture_02.png" id="1_a6n2y"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wa3xy"]
+albedo_texture = ExtResource("1_a6n2y")
+
+[sub_resource type="Environment" id="Environment_87teg"]
+ambient_light_source = 2
+ambient_light_color = Color(1, 1, 1, 1)
+
+[node name="CSGCombiner3D" type="CSGCombiner3D" unique_id=9915900]
+use_collision = true
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1671039913]
+size = Vector3(100, 1, 100)
+material = SubResource("StandardMaterial3D_wa3xy")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=808442182]
+transform = Transform3D(1, 0, 0, 0, 0.6820877, 0.7312704, 0, -0.7312704, 0.6820877, 0, 35.58228, 42.599205)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=1130747662]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.0745792, 0)
+size = Vector3(10, 10, 10)
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="." unique_id=99844443]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.375427, 4.0745792, 0)
+size = Vector3(10, 10, 10)
+
+[node name="CSGBox3D6" type="CSGBox3D" parent="." unique_id=58986617]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.133343, 4.0745792, 0)
+size = Vector3(10, 10, 10)
+
+[node name="CSGBox3D7" type="CSGBox3D" parent="." unique_id=800437871]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.133343, 4.0745792, 22.693127)
+size = Vector3(10, 10, 10)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="." unique_id=963677772]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.0745792, 20.490341)
+size = Vector3(10, 10, 10)
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="." unique_id=1812474826]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.0745792, -23.391968)
+size = Vector3(10, 10, 10)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=546628851]
+environment = SubResource("Environment_87teg")

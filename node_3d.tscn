@@ -1,0 +1,29 @@
+[gd_scene load_steps=5 format=3 uid="uid://mgp02mkor0at"]
+
+[ext_resource type="Script" uid="uid://dnvtohmnhl0e3" path="res://overworld.gd" id="1_a0tk4"]
+[ext_resource type="Texture2D" uid="uid://bdutla187ntvf" path="res://new_viewport_texture.tres" id="1_noarx"]
+[ext_resource type="PackedScene" uid="uid://c5rxnheeggnuj" path="res://csg_combiner_3d.tscn" id="2_a0tk4"]
+[ext_resource type="PackedScene" uid="uid://ee45rg8kpse4" path="res://csg_combiner_3d2.tscn" id="3_r3fl7"]
+
+[node name="Node3D" type="Node3D" unique_id=1774569442]
+
+[node name="SubViewport" type="SubViewport" parent="." unique_id=822232713]
+oversampling = false
+size = Vector2i(256, 192)
+render_target_update_mode = 4
+
+[node name="overworld" type="Node3D" parent="SubViewport" unique_id=612475957 node_paths=PackedStringArray("viewport_tex")]
+script = ExtResource("1_a0tk4")
+viewport_tex = NodePath("../../TextureRect")
+initial_area_scene = ExtResource("2_a0tk4")
+next_area_scene = ExtResource("3_r3fl7")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=444776599]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_noarx")
+expand_mode = 1
+stretch_mode = 5
